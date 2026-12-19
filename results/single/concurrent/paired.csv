@@ -1,0 +1,13 @@
+profile,stage,c,n,both_pass,candidate_only,qwen_only,both_fail,candidate_faster_both_pass,median_latency_ratio_both_pass,wall_time_ratio,output_token_ratio,core_pass,core_n,core_waves_s,patch_pass
+qwen,agents,4,104,99,0,0,5,0,1.0,1.0,1.0,8,8,30.704825,True
+qwen,agents,8,104,98,0,0,6,0,1.0,1.0,1.0,7,8,19.998055,True
+qwen,queue,4,32,30,0,0,2,0,1.0,1.0,1.0,7,8,,True
+qwen,queue,8,32,30,0,0,2,0,1.0,1.0,1.0,7,8,,True
+bench-k15b,agents,4,104,99,5,0,0,2,1.320256,1.192788,1.579318,8,8,31.339522,True
+bench-k15b,agents,8,104,98,6,0,0,25,1.058654,1.046746,1.586628,8,8,19.717707,True
+bench-k15b,queue,4,32,30,2,0,0,11,1.094462,0.986604,1.295185,8,8,,True
+bench-k15b,queue,8,32,30,2,0,0,9,1.105665,0.877366,1.201288,8,8,,True
+bench-k7,agents,4,104,99,5,0,0,2,1.441351,1.193621,1.57782,8,8,25.909327,True
+bench-k7,agents,8,104,98,6,0,0,17,1.093647,0.967418,1.585122,8,8,13.357217,True
+bench-k7,queue,4,32,30,2,0,0,8,1.236871,0.907964,1.211534,8,8,,True
+bench-k7,queue,8,32,30,2,0,0,9,1.182207,0.691561,1.123702,8,8,,True

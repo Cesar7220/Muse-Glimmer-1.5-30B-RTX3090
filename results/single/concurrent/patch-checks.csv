@@ -1,0 +1,13 @@
+profile,stage,c,passed_original,attempts,invalid_info,incomplete_outer
+qwen,agents,4,True,1,pass,pass
+qwen,agents,8,True,1,failed,failed
+qwen,queue,4,True,1,pass,failed
+qwen,queue,8,True,1,pass,pass
+bench-k15b,agents,4,True,1,pass,pass
+bench-k15b,agents,8,True,1,pass,pass
+bench-k15b,queue,4,True,1,pass,pass
+bench-k15b,queue,8,True,1,pass,pass
+bench-k7,agents,4,True,1,pass,pass
+bench-k7,agents,8,True,1,pass,pass
+bench-k7,queue,4,True,1,pass,pass
+bench-k7,queue,8,True,1,pass,pass
